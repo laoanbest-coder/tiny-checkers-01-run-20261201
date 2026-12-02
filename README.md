@@ -1,7 +1,11 @@
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/laoanbest-coder/tiny-checkers-01-run-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/laoanbest-coder/tiny-checkers-01-run-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 # Tiny Checkers — a 4 KB Python checkers engine
 
 An 8x8 English draughts (OpenSpiel dialect) engine in a single `main.py`
-(2,829 bytes): 64-bit bitboards, alpha-beta search with a transposition
+(2,949 bytes): 64-bit bitboards, alpha-beta search with a transposition
 table, capture quiescence, move ordering (TT / captures / crowning /
 killers / history), and a material + piece-square evaluation. It plays a
 whole make.fun trial through the env at `MAKEFUN_ENV_URL` (`/game`,
@@ -15,7 +19,7 @@ no network beyond the env, no unseeded randomness.
 
 ## Local results (kit practice trials, kit scorer)
 
-- trial-0: Elo **1181** (3W / 15D / 6L), our think 248.6s of the 360s clock
+- trial-0: Elo **1175** (5W / 18D / 1L), our think 248.6s of the 360s clock
 - determinism replay check: 1,204 our-moves replayed, 0 mismatches; see STATUS.md
 
 ## Layout
